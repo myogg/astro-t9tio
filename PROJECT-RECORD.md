@@ -86,3 +86,14 @@
 - Per user request, removed all section headings from the GTA 6 article body and retained the content as continuous prose, including the quoted GitHub post and source links.
 - Update commit: `4034a40db13f0019264faf5436cea4a3ce7c22a2`.
 - Only the article file was changed; deployment status remains unverified.
+
+
+## 2026-11-30 — Modern Web Guidance article
+- Added `src/content/blog/2026-11-30-chrome-modern-web-guidance.md` to `main`.
+- Article title: Chrome 开源 Modern Web Guidance，帮助 AI 编程工具采用现代前端实践.
+- Article commit: `63e4f437c71766a392b849144ce2e56ec67d81b8`.
+- Based on the official Chrome for Developers documentation: https://developer.chrome.com/docs/modern-web-guidance?hl=zh-cn and the official repository https://github.com/GoogleChrome/modern-web-guidance.
+- The article explains the skills package, its 200+ expert-reviewed guides, modern HTML/CSS/JavaScript recommendations, browser compatibility targets, and legacy-scan workflow.
+- Per user request, the body uses continuous paragraphs without section headings. No image was supplied or added.
+- No theme, layout, CSS, configuration, homepage, or existing article files were changed.
+- Deployment status: not yet verified; the article is committed to `main`, but Cloudflare deployment and the rendered page still need checking.
