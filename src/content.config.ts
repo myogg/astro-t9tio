@@ -14,7 +14,6 @@ const blog = defineCollection({
       date: z.coerce.date().optional(),
       pubDate: z.coerce.date().optional(),
       description: z.string().optional(),
-      audio: z.string().url().optional(),
       author: z.string().optional(),
       tags: z.array(z.string()).default([]),
       /** Set to true to keep a post out of listings and the build. */
