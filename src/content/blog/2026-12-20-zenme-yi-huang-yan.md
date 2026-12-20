@@ -28,10 +28,3 @@ tags: ["音乐", "歌词"]
 才发现最好的年华已散场
 
 </div>
-
-<div style="max-width: 680px; margin: 2rem auto; text-align: center;">
-  <audio controls preload="none" style="width: 100%;">
-    <source src="https://i.134688.xyz/file/1797775041853_%E6%80%8E%E4%B9%88%E4%B8%80%E6%99%83%E7%9C%BC_-_%E7%A7%A6%E6%BB%A1%E5%A0%82.mp3" type="audio/mpeg">
-    您的浏览器暂不支持音频播放。
-  </audio>
-</div>
