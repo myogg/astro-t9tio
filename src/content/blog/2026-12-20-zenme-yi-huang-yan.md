@@ -1,4 +1,6 @@
 ---
+import AudioPlayer from "../../components/AudioPlayer.astro";
+
 title: "怎么一晃眼"
 date: "2026-12-20 21:58"
 description: "秦满堂《怎么一晃眼》歌词。怎么一晃眼就到了这个年纪，父母添了白发，人生也越走越匆忙。"
@@ -28,3 +30,5 @@ tags: ["音乐", "歌词"]
 才发现最好的年华已散场
 
 </div>
+
+<AudioPlayer src="https://i.134688.xyz/file/1797775041853_%E6%80%8E%E4%B9%88%E4%B8%80%E晃%E7%9C%BC_-_%E7%A7%A6%E6%BB%A1%E5%A0%82.mp3" title="秦满堂《怎么一晃眼》" />
